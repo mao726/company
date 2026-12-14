@@ -16,6 +16,8 @@
 | [03_jujutsu.md](03_jujutsu.md) | 呪術廻戦（MAPPA） |
 | [04_kenshin.md](04_kenshin.md) | るろうに剣心（1996年版・追憶編・2023年版） |
 | [05_comparison.md](05_comparison.md) | 4作品の比較と、オリジナル作品に使う「演出の文法」のまとめ |
+| [06_sound_voice.md](06_sound_voice.md) | 音と声（4作品横断）：息づかい、口に出す声と心の声、技名の叫び、効果音、音楽の入れ方、ミックス |
+| [07_viewing_worksheet.md](07_viewing_worksheet.md) | 視聴して細部を埋めるためのワークシート（メモで「未確認」のままの画面の細部を1カットずつ記録する） |
 
 ## 読む順番
 
